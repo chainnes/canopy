@@ -201,3 +201,25 @@ Out of scope, on purpose:
 - gitleaks, multi-user auth, and a real mail send.
 
 Safety notes for the checks that do exist are in [docs/SAFETY.md](docs/SAFETY.md).
+
+---
+
+## Portfolio summary
+
+**Canopy** is listed on [charlenecordero.com/portfolio](https://charlenecordero.com/portfolio) under **AI & Automation**.
+
+An agentic desk for a fictional freelancer. It scores job posts and holds every draft until a person confirms it.
+
+- **Portfolio status:** Prototype
+- **Live demo:** None published yet
+- **Portfolio tags:** TypeScript, Node.js, Agents
+
+## Tech stack
+
+- TypeScript
+- Node.js
+- Agents
+
+## License
+
+No license file is included yet. Until one is added, all rights are reserved by the author. Ask before reusing the code or content.
